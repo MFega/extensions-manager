@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+      <div class="intro">
+        <div class="logo">
+          <img src="./assets/images/logo.svg" alt="">
+        </div>
+        <div class="mode">
+          <img id="moon" src="./assets/images/icon-moon.svg" alt="">
+          <img id="sun" src="./assets/images/icon-sun.svg" alt="">
+        </div>
+      </div>
+
+      <div class="extension">
+        <div class="text">
+          <h1>Extensions List</h1>
+        </div>
+        <div class="cases">
+          <button onclick="filterTools('all')">All</button>
+          <button onclick="filterTools('active')">Active</button>
+          <button onclick="filterTools('inactive')">Inactive</button>
+        </div>
+      </div>
+
+      <div class="boxes">
+
+        <!-- Boxxxxxxxxxxxxxxxxxxxxxx 1 -->
+        <div class="box inactive" data-index="0">
+          <div class="box-content-1">
+          <div class="box-img">
+              <img src="./assets/images/logo-devlens.svg" alt="">
+            </div>
+            <div class="content">
+              <h3>DevLens</h3>
+              <p>Quickly inspect page layouts and visualize element boundaries.</p>
+            </div>
+        </div>
+      
+
+      <div class="box-content-2">
+        <button class="remove">Remove</button>
+        <div class="toggle" data-target="ball-1" >
+          <div class="ball" id="ball-1"></div>
+        </div>
+      </div>
+      </div>
+
+ <!-- Boxxxxxxxxxxxxxxxxxxxxxx 2 -->
+ <div class="box extension-card inactive" data-index="1">
+  <div class="box-content-1">
+  <div class="box-img">
+      <img src="./assets/images/logo-style-spy.svg" alt="">
+    </div>
+    <div class="content">
+      <h3>StyleSpy</h3>
+      <p>Instantly analyze and copy CSS from any webapage element</p>
+    </div>
+</div>
+
+
+<div class="box-content-2">
+  <button class="remove">Remove</button>
+<div class="toggle" data-target="ball-2">
+  <div class="ball" id="ball-2"></div>
+</div>
+</div>
+</div>
+
+ <!-- Boxxxxxxxxxxxxxxxxxxxxxx 3 -->
+ <div class="box inactive" data-index="2">
+  <div class="box-content-1">
+  <div class="box-img">
+      <img src="./assets/images/logo-speed-boost.svg" alt="">
+    </div>
+    <div class="content">
+      <h3>SpeedBoost</h3>
+      <p>Optimizes browser resource usage to accelerate page loading.</p>
+    </div>
+</div>
+
+
+<div class="box-content-2">
+  <button class="remove">Remove</button>
+<div class="toggle" data-target="ball-3">
+  <div class="ball" id="ball-3"></div>
+</div>
+</div>
+</div>
+
+
+ <!-- Boxxxxxxxxxxxxxxxxxxxxxx 4-->
+ <div class="box inactive" data-index="3">
+  <div class="box-content-1">
+  <div class="box-img">
+      <img src="./assets/images/logo-json-wizard.svg" alt="">
+    </div>
+    <div class="content">
+      <h3>JSONWizard</h3>
+      <p>Formats, validates and prettifies JSON responses in-browser.</p>
+    </div>
+</div>
+
+
+<div class="box-content-2">
+  <button class="remove">Remove</button>
+<div class="toggle" data-target="ball-4">
+  <div class="ball" id="ball-4"></div>
+</div>
+</div>
+</div>
+
+
+ <!-- Boxxxxxxxxxxxxxxxxxxxxxx 5 -->
+ <div class="box inactive" data-index="4">
+  <div class="box-content-1">
+  <div class="box-img">
+      <img src="./assets/images/logo-tab-master-pro.svg" alt="">
+    </div>
+    <div class="content">
+      <h3>TabMaster Pro</h3>
+      <p>Organizes browser tabs into groups and sessions.</p>
+    </div>
+</div>
+
+
+<div class="box-content-2">
+  <button class="remove">Remove</button>
+<div class="toggle" data-target="ball-5">
+  <div class="ball" id="ball-5"></div>
+</div>
+</div>
+</div>
+
+ <!-- Boxxxxxxxxxxxxxxxxxxxxxx 6 -->
+ <div class="box inactive" data-index="5">
+  <div class="box-content-1">
+  <div class="box-img">
+      <img src="./assets/images/logo-viewport-buddy.svg" alt="">
+    </div>
+    <div class="content">
+      <h3>ViewportBuddy</h3>
+      <p>Simulates various screen resolutions directly within the browser.</p>
+    </div>
+</div>
+
+
+<div class="box-content-2">
+  <button class="remove">Remove</button>
+<div class="toggle" data-target="ball-6">
+  <div class="ball" id="ball-6"></div>
+</div>
+</div>
+</div>
+
+ <!-- Boxxxxxxxxxxxxxxxxxxxxxx 7 -->
+ <div class="box inactive" data-index="6">
+  <div class="box-content-1">
+  <div class="box-img">
+      <img src="./assets/images/logo-markup-notes.svg" alt="">
+    </div>
+    <div class="content">
+      <h3>Markup Notes</h3>
+      <p>Enables annotation ad notes directly onto webpages for collaborative debugging.</p>
+    </div>
+</div>
+
+
+<div class="box-content-2">
+  <button class="remove">Remove</button>
+<div class="toggle" data-target="ball-7">
+  <div class="ball" id="ball-7"></div>
+</div>
+</div>
+</div>
+
+
+ <!-- Boxxxxxxxxxxxxxxxxxxxxxx 8 -->
+ <div class="box inactive" data-index="7">
+  <div class="box-content-1">
+  <div class="box-img">
+      <img src="./assets/images/logo-grid-guides.svg" alt="">
+    </div>
+    <div class="content">
+      <h3>GridGuides</h3>
+      <p>Overlay customizable grids and alignment guides on any webpage.</p>
+    </div>
+</div>
+
+
+<div class="box-content-2">
+  <button class="remove" >Remove</button>
+<div class="toggle" data-target="ball-8">
+  <div class="ball" id="ball-8"></div>
+</div>
+</div>
+</div>
+
+ <!-- Boxxxxxxxxxxxxxxxxxxxxxx 9 -->
+ <div class="box inactive" data-index="8">
+  <div class="box-content-1">
+  <div class="box-img">
+      <img src="./assets/images/logo-palette-picker.svg" alt="">
+    </div>
+    <div class="content">
+      <h3>Palette Picker</h3>
+      <p>Instantly extracts color palettes from any webpage.</p>
+    </div>
+</div>
+
+
+<div class="box-content-2">
+  <button class="remove">Remove</button>
+<div class="toggle" data-target="ball-9">
+  <div class="ball" id="ball-9"></div>
+</div>
+</div>
+</div>
+
+
+ <!-- Boxxxxxxxxxxxxxxxxxxxxxx 10 -->
+ <div class="box inactive" data-index="9">
+  <div class="box-content-1">
+  <div class="box-img">
+      <img src="./assets/images/logo-link-checker.svg" alt="">
+    </div>
+    <div class="content">
+      <h3>LinkChecker</h3>
+      <p>Scans and highlights broken links on any page.</p>
+    </div>
+</div>
+
+
+<div class="box-content-2">
+  <button class="remove">Remove</button>
+<div class="toggle" data-target="ball-10">
+  <div class="ball" id="ball-10"></div>
+</div>
+</div>
+</div>
+
+
+ <!-- Boxxxxxxxxxxxxxxxxxxxxxx 11 -->
+ <div class="box inactive" data-index="10">
+  <div class="box-content-1">
+  <div class="box-img">
+      <img src="./assets/images/logo-dom-snapshot.svg" alt="">
+    </div>
+    <div class="content">
+      <h3>DOM Snapshot</h3>
+      <p>Capture and export DOM structures quickly.</p>
+    </div>
+</div>
+
+
+<div class="box-content-2">
+<button class="remove">Remove</button>
+<div class="toggle" data-target="ball-11">
+  <div class="ball" id="ball-11"></div>
+</div>
+</div>
+</div>
+
+
+ <!-- Boxxxxxxxxxxxxxxxxxxxxxx 12 -->
+ <div class="box inactive" data-index="11">
+  <div class="box-content-1">
+  <div class="box-img">
+      <img src="./assets/images/logo-console-plus.svg" alt="">
+    </div>
+    <div class="content">
+      <h3>ConsolePlus</h3>
+      <p>Enhanced developer console with advanced filtering and logging.</p>
+    </div>
+</div>
+
+
+<div class="box-content-2">
+<button class="remove">Remove</button>
+<div class="toggle" data-target="ball-12">
+  <div class="ball" id="ball-12"></div>
+</div>
+</div>
+</div>
+
+    </div>
+  
+
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+
+  <script src="function.js"></script>
+</body>
+</html>
